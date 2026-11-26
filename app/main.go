@@ -27,7 +27,7 @@ func decodeBencode(bencodedString string) (interface{}, error) {
 		}
 
 		lengthStr := bencodedString[:firstColonIndex]
-
+		
 		length, err := strconv.Atoi(lengthStr)
 		if err != nil {
 			return "", err
@@ -47,15 +47,13 @@ func main() {
 
 	if command == "decode" {
 		// TODO: Uncomment the code below to pass the first stage
-		//
+
 		// bencodedValue := os.Args[2]
-		//
 		// decoded, err := decodeBencode(bencodedValue)
 		// if err != nil {
 		// 	fmt.Println(err)
 		// 	return
 		// }
-		//
 		// jsonOutput, _ := json.Marshal(decoded)
 		// fmt.Println(string(jsonOutput))
 	} else {
